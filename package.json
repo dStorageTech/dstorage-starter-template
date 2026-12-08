@@ -22,7 +22,7 @@
     "clean": "node scripts/clean.mjs"
   },
   "dependencies": {
-    "@dstorage-tech/dstorage-sdk": "^0.4.4"
+    "@dstorage-tech/dstorage-sdk": "^0.5.0"
   },
   "overrides": {
     "uuid": ">=11.1.1",
@@ -31,7 +31,10 @@
     "@swc/wasm": "1.15.30",
     "ws": ">=7.5.11",
     "secp256k1": ">=5.0.1",
-    "elliptic": ">=6.6.1"
+    "elliptic": ">=6.6.1",
+    "@originjs/vite-plugin-commonjs": {
+      "esbuild": "^0.28.2"
+    }
   },
   "devDependencies": {
     "@originjs/vite-plugin-commonjs": "^1.0.3",
@@ -48,7 +51,6 @@
     "keccak@3.0.4": true,
     "keccak@3.0.2": true,
     "classic-level@3.0.0": true,
-    "esbuild@0.14.54": true,
     "esbuild@0.28.2": true,
     "utf-8-validate@6.0.6": true,
     "utf-8-validate@5.0.10": true,

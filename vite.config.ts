@@ -44,6 +44,6 @@ export default defineConfig({
     target: "esnext",
   },
   optimizeDeps: {
-    exclude: ["@midnight-ntwrk/*"],
+    exclude: ["@midnight-ntwrk/*", "@midnightntwrk/*"],
   },
 });
